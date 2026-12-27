@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./assets/himanshu-original.webp" alt="Himanshu Kumar" width="230" />
-</div>
+<p align="center">
+  <img src="./ascii-portrait.svg" alt="ASCII portrait of Himanshu" width="600">
+</p>
 
 Hello everyone, this is my first portfolio that i am making with what i have learnt.It contains my journey , education , skills , projects , interests and goals i want to achieve.
 Below are the links to the other files.
