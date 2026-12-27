@@ -5,7 +5,7 @@
 
 Hello everyone, this is my first portfolio that i am making with what i have learnt.It contains my journey , education , skills , projects , interests and goals i want to achieve.
 
-(introduction)(./introduction.md)
+(introduction)(introduction.md)
 (education)(./education.md)
 (skills)(./skills.md)
 (projects)(./projects.md)
