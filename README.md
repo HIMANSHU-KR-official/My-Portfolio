@@ -3,10 +3,11 @@
 </div>
 
 Hello everyone, this is my first portfolio that i am making with what i have learnt.It contains my journey , education , skills , projects , interests and goals i want to achieve.
+Below are the links to the other files.
 
-(introduction)(introduction.md)
-(education)(./education.md)
-(skills)(./skills.md)
-(projects)(./projects.md)
-(interests)(./interests.md)
-(goals)(./goals.md)
+Introduction - 
+Education -
+Skills -
+Projects - 
+Interests -
+Goals -
