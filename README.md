@@ -6,8 +6,8 @@ Hello everyone, this is my first portfolio that i am making with what i have lea
 Below are the links to the other files.
 
 Introduction - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/introduction.md
-Education -
-Skills -
-Projects - 
-Interests -
-Goals -
+Education - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/education.md
+Skills - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/skills.md
+Projects - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/projects.md
+Interests - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/interests.md
+Goals - https://github.com/HIMANSHU-KR-official/My-Portfolio/blob/main/goals.md
