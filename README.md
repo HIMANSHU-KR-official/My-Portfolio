@@ -1,4 +1,4 @@
-<img src="./ascii-portrait.svg" alt="ASCII portrait of Himanshu" width="480" align="left">
+<img alt="portrait of Himanshu" src="https://github.com/user-attachments/assets/b2898d17-8aff-4cb0-be35-c2926bc6677b" width="480" align="left" />
 
 Hello everyone, this is my first portfolio that i am making with what i have learnt.It contains my journey , education , skills , projects , interests and goals i want to achieve.
 Below are the links to the other files.
